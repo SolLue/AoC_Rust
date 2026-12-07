@@ -146,9 +146,6 @@ fn find_coordinates(id_coords: &mut HashMap<String, Coordinate>, instructions: &
         let (i, var) = match best {
             Some((_, i, v)) => (i, v),
             None => {
-                for e in equations.iter().filter(|e| e.terms.contains_key(goal)) {
-                    println!("{:?} x={} y={}", e.terms, e.x, e.y);
-                }
                 return None;
             }
         };
