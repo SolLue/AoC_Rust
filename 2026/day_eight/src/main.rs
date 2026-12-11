@@ -10,7 +10,7 @@ fn read_input(day: &str) -> String {
 }
 
 fn main() {
-    println!("2026 - Day One");
+    println!("2026 - Day Eight");
 
     let input = read_input("day_eight.txt");
     let input_vec_str: Vec<&str> = input.lines().collect();
